@@ -11,6 +11,8 @@
 <meta property="og:image" content="/assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/theme.js"></script>
 </head>
@@ -61,6 +63,7 @@
   <div class="hero" id="hero">
     <svg class="gear" aria-hidden="true"><use href="#i-gear"/></svg>
     <svg class="gear two" aria-hidden="true"><use href="#i-gear"/></svg>
+    <div class="hero-copy">
     <p class="kicker in"><i></i>JIE–PERB Engineering Mentorship</p>
     <h1 class="in swap" id="title">Build your engineering portfolio.</h1>
     <p class="intro in swap" id="intro">Identify competency gaps, plan assignments with your mentor and document your engineering experience.</p>
@@ -68,7 +71,27 @@
       <a id="primary" class="btn btn-gold swap" href="https://forms.gle/BvVBwQxq2BHjSUFW7" target="_blank" rel="noopener"><span id="primary-label">Submit competency review</span><svg><use href="#i-arrow"/></svg></a>
       <a class="btn btn-ghost" href="#milestones" data-scroll>See the cohort timeline</a>
     </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="glass g-main">
+        <div class="g-head"><span class="g-ring" style="--p:62"><b>62%</b></span><span><b>Competency progress</b><small>Your EC1–EC13 self-assessment</small></span></div>
+        <div class="g-bars">
+          <span><i>EC1</i><em style="--w:90%"></em></span>
+          <span><i>EC2</i><em style="--w:66%"></em></span>
+          <span><i>EC3</i><em style="--w:40%"></em></span>
+          <span><i>EC4</i><em style="--w:75%"></em></span>
+          <span><i>EC5</i><em style="--w:30%"></em></span>
+        </div>
+      </div>
+      <div class="glass g-meet"><span class="g-ico">&#128197;</span><span><b>Monthly check-in</b><small>With your mentor</small></span></div>
+      <div class="glass g-done"><span class="g-tick">&#10003;</span><span><b>Action completed</b><small>Evidence added to portfolio</small></span></div>
+    </div>
   </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>EC1</span><span>EC2</span><span>EC3</span><span>EC4</span><span>EC5</span><span>EC6</span><span>EC7</span><span>EC8</span><span>EC9</span><span>EC10</span><span>EC11</span><span>EC12</span><span>EC13</span>
+    <span>EC1</span><span>EC2</span><span>EC3</span><span>EC4</span><span>EC5</span><span>EC6</span><span>EC7</span><span>EC8</span><span>EC9</span><span>EC10</span><span>EC11</span><span>EC12</span><span>EC13</span>
+  </div></div>
 
   <div class="sec">
     <div class="sec-head reveal"><div><p class="eyebrow">Quick actions</p><h2>Two forms. That’s it.</h2></div></div>
@@ -286,6 +309,7 @@
   if (!reduce && matchMedia('(pointer:fine)').matches) hero.addEventListener('pointermove', e => {
     const r = hero.getBoundingClientRect();
     hero.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - .5).toFixed(3)); hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - .5).toFixed(3));
   });
 
   /* ---- button ripple ---- */
