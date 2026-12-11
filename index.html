@@ -483,6 +483,7 @@ footer a{color:var(--teal);font-weight:600;text-decoration:none}
   const params = new URLSearchParams(location.search);
   let saved = params.get('role'); if (!views[saved]) { try { saved = localStorage.getItem('jie-perb-role'); } catch(e){} }
   setRole(views[saved] ? saved : 'mentee', false);
+  observe(document);
   route();
   const relayout = () => { movePill(tabsEl, tabPill, tabsEl.querySelector('[aria-current]')); movePill(roleEl, knob, roleBtns.find(b => b.getAttribute('aria-pressed') === 'true')); };
   addEventListener('resize', relayout);
