@@ -122,9 +122,9 @@ a.card{text-decoration:none;color:inherit}
 .steps li{position:relative;display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start;padding:12px 0;counter-increment:s}
 .steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:750;font-size:.95rem;background:#fff;border:2px solid var(--line);color:var(--muted);position:relative;z-index:1;transition:all .5s var(--ease)}
 .steps.is-visible li::before{border-color:var(--teal-2);color:var(--teal);box-shadow:0 0 0 5px #e4f3f2}
-.steps.is-visible li:nth-child(2)::before{transition-delay:.45s}
-.steps.is-visible li:nth-child(3)::before{transition-delay:.85s}
-.steps.is-visible li:nth-child(4)::before{transition-delay:1.25s;border-color:var(--gold-2);color:#8a5d06;box-shadow:0 0 0 5px #fbf0d6}
+.steps.is-visible li:nth-of-type(2)::before{transition-delay:.45s}
+.steps.is-visible li:nth-of-type(3)::before{transition-delay:.85s}
+.steps.is-visible li:nth-of-type(4)::before{transition-delay:1.25s;border-color:var(--gold-2);color:#8a5d06;box-shadow:0 0 0 5px #fbf0d6}
 .steps strong{display:block;color:var(--ink);font-size:1.05rem;letter-spacing:-.01em;margin-top:2px}
 .steps li span{display:inline-block;margin-top:4px;font-size:.82rem;font-weight:650;color:var(--teal);background:#e8f4f3;padding:2px 10px;border-radius:999px}
 .focus{background:linear-gradient(160deg,#fffaf0,#fdf1d6);border-color:#f1dfb4}
